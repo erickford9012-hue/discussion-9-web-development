@@ -1,0 +1,133 @@
+/* =========================================================
+   Code & Roast - Starter CSS Stylesheet
+   ========================================================= */
+
+/* 1. Base Page Reset & Default Typography */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #242037;
+  background-color: #ffffff;
+}
+
+/* 2. Reusable Layout Container Class */
+.container {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* 3. Header & Background Gradient */
+.hero-banner {
+  background: linear-gradient(120deg, #172a57, #372453);
+  color: #ffffff;
+  text-align: center;
+  padding: 3rem 1rem;
+  margin-bottom: 2rem;
+}
+
+/* 4. Navigation Links */
+.main-nav {
+  margin-top: 1.5rem;
+}
+
+.nav-link {
+  display: inline-block;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  margin: 0 0.3rem;
+  border-radius: 6px;
+  background-color: #ffffff18;
+  transition: background-color 150ms ease;
+}
+
+.nav-link:hover,
+.nav-link:focus-visible {
+  background-color: #ffffff30;
+}
+
+/* 5. Reusable Card Class for Sections */
+.card {
+  background-color: #ffffff;
+  border: 2px solid;
+  border-radius: 10px;
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+#story {
+  border-color: #416fc5;
+}
+
+#menu {
+  border-color: #7652b0;
+}
+
+.card h2 {
+  color: #242037;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #dedbe8;
+  padding-bottom: 0.5rem;
+}
+
+/* 6. Images & Media */
+.featured-img {
+  width: 280px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid #4d437a;
+}
+
+.brand-badge {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* 7. Lists & Custom Classes */
+.highlight {
+  color: #242037;
+  font-weight: bold;
+}
+
+.menu-list {
+  padding-inline-start: 1.25rem;
+}
+
+/* Flexbox Helper for Nested Content */
+.content-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.text-block {
+  flex: 1;
+  min-width: min(250px, 100%);
+}
+
+.text-block p {
+  margin-bottom: 1rem;
+}
+
+/* 8. Footer */
+.site-footer {
+  text-align: center;
+  padding: 1.5rem;
+  color: #4a4357;
+  font-size: 0.9rem;
+}
+
+.site-footer a {
+  color: #544183;
+}
